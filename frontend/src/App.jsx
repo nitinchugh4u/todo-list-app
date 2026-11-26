@@ -359,8 +359,8 @@ function App() {
         type="button"
         onClick={() => toggleTask(task)}
         className={`grid h-[16px] w-[16px] shrink-0 place-items-center border ${task.status === "Completed"
-            ? "border-[#4965ed] bg-[#4965ed] text-white"
-            : "border-[#91a5ff] bg-white text-[#4965ed]"
+          ? "border-[#4965ed] bg-[#4965ed] text-white"
+          : "border-[#91a5ff] bg-white text-[#4965ed]"
           }`}
         aria-label="Toggle task status"
       >
@@ -374,8 +374,8 @@ function App() {
       >
         <span
           className={`block truncate text-[14px] font-medium ${task.status === "Completed"
-              ? "text-slate-400 line-through"
-              : "text-slate-800"
+            ? "text-slate-400 line-through"
+            : "text-slate-800"
             }`}
         >
           {task.title}
@@ -522,8 +522,8 @@ function App() {
                     key={dateKey(day)}
                     onClick={() => setSelectedDate(day)}
                     className={`flex flex-col items-center gap-1 rounded-sm py-2 text-[10px] ${active
-                        ? "bg-[#4965ed] text-white"
-                        : "text-slate-400"
+                      ? "bg-[#4965ed] text-white"
+                      : "text-slate-400"
                       }`}
                   >
                     <span className={active ? "text-white" : "text-[#C0C0C0]"}>
@@ -598,9 +598,9 @@ function App() {
                 </span>
               </div>
 
-              <div className="h-[24px] w-full overflow-hidden bg-[#253C98]">
+              <div className="h-[24px] w-full overflow-hidden bg-[#E6E6E6]">
                 <div
-                  className="h-full bg-[#263e9e] transition-all"
+                  className="h-full bg-[#4965ed] transition-all"
                   style={{ width: `${progress}%` }}
                 />
               </div>
@@ -717,8 +717,8 @@ function App() {
                       <button
                         onClick={() => toggleTask(task)}
                         className={`grid h-[20px] w-[20px] shrink-0 place-items-center border ${task.status === "Completed"
-                            ? "border-[#4566EC] bg-white text-[#4566EC]"
-                            : "border-[#4566EC] bg-white text-[#4566EC]"
+                          ? "border-[#4566EC] bg-white text-[#4566EC]"
+                          : "border-[#4566EC] bg-white text-[#4566EC]"
                           }`}
                         aria-label="Toggle task"
                       >
@@ -730,8 +730,8 @@ function App() {
                       <button
                         onClick={() => toggleTask(task)}
                         className={`flex-1 truncate py-2 text-left text-[14px] font-bold ${task.status === "Completed"
-                            ? "text-slate-400 line-through"
-                            : "text-slate-800"
+                          ? "text-slate-400 line-through"
+                          : "text-slate-800"
                           }`}
                       >
                         {task.title}
